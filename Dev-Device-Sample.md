@@ -1,5 +1,3 @@
-# Dev Device Sample
-
 ### ESP32_LCDKIT
 ```
 #define TFT_BL 23
