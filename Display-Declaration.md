@@ -1,163 +1,163 @@
 * RST pin is optional (The display RST pin can simply connect to the dev board reset pin, input -1 in this case)
 
-### GC9A01 IPS LCD 240x240
+## GC9A01 IPS LCD 240x240
 ```
 Arduino_GFX *gfx = new Arduino_GC9A01(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### HX8347C IPS LCD 240x320
+## HX8347C IPS LCD 240x320
 ```
 Arduino_GFX *gfx = new Arduino_HX8347C(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### HX8347D IPS LCD 240x320
+## HX8347D IPS LCD 240x320
 ```
 Arduino_GFX *gfx = new Arduino_HX8347D(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### HX8352C IPS LCD 240x400
+## HX8352C IPS LCD 240x400
 ```
 Arduino_GFX *gfx = new Arduino_HX8352C(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### HX8357B IPS LCD 320x480
+## HX8357B IPS LCD 320x480
 ```
 Arduino_GFX *gfx = new Arduino_HX8357B(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### ILI9225 LCD 176x220
+## ILI9225 LCD 176x220
 ```
 Arduino_GFX *gfx = new Arduino_ILI9225(bus, 7 /* RST */);
 ```
 
-### ILI9341 LCD 240x320
+## ILI9341 LCD 240x320
 ```
 Arduino_GFX *gfx = new Arduino_ILI9341(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### ILI9481 LCD 320x480
+## ILI9481 LCD 320x480
 This display not support 16-bit SPI. It require convert from 16-bit to 18-bit for every pixels so it is not very efficient.
 ```
 Arduino_GFX *gfx = new Arduino_ILI9481_18bit(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### ILI9486 LCD 320x480
+## ILI9486 LCD 320x480
 This display not support 16-bit SPI. It require convert from 16-bit to 18-bit for every pixels so it is not very efficient.
 ```
 Arduino_GFX *gfx = new Arduino_ILI9486_18bit(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### ILI9488 LCD 320x480
+## ILI9488 LCD 320x480
 This display not support 16-bit SPI. It require convert from 16-bit to 18-bit for every pixels so it is not very efficient.
 ```
 Arduino_GFX *gfx = new Arduino_ILI9488_18bit(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### JBT6K71 LCD 240x320
+## JBT6K71 LCD 240x320
 ```
 Arduino_GFX *gfx = new Arduino_JBT6K71(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */,
     240 /* width */, 320 /* height */, 0 /* col offset 1 */, 0 /* row offset 1 */, 16 /* col offset 2 */, 0 /* row offset 2 */);
 ```
 
-### R61529 IPS LCD 320x480
+## R61529 IPS LCD 320x480
 ```
 Arduino_GFX *gfx = new Arduino_R61529(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### SEPS525 OLED 160x128
+## SEPS525 OLED 160x128
 ```
 Arduino_GFX *gfx = new Arduino_SEPS525(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### SSD1283A OLED 130x130
+## SSD1283A OLED 130x130
 ```
 Arduino_GFX *gfx = new Arduino_SSD1283A(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### SSD1331 OLED 96x64
+## SSD1331 OLED 96x64
 ```
 Arduino_GFX *gfx = new Arduino_SSD1331(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### SSD1351 OLED 128x128
+## SSD1351 OLED 128x128
 ```
 Arduino_GFX *gfx = new Arduino_SSD1351(bus, 7 /* RST */, 0 /* rotation */);
 ```
 
-### ST7735 LCD
+## ST7735 LCD
 ST7735 have many variations, so the parameters is a little bit long.
 
-1.8" REDTAB 128x160
+### 1.8" REDTAB 128x160
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 0 /* rotation */);
 ```
-1.8" BLACKTAB 128x160
+### 1.8" BLACKTAB 128x160
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */,
     128 /* width */, 160 /* height */, 2 /* col offset 1 */, 1 /* row offset 1 */, 2 /* col offset 2 */, 1 /* row offset 2 */, false /* BGR */);
 ```
-1.8" GREENTAB A 128x160
+### 1.8" GREENTAB A 128x160
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */,
     128 /* width */, 160 /* height */, 2 /* col offset 1 */, 1 /* row offset 1 */, 2 /* col offset 2 */, 1 /* row offset 2 */);
 ```
-1.8" GREENTAB B 128x160
+### 1.8" GREENTAB B 128x160
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */,
     128 /* width */, 160 /* height */, 2 /* col offset 1 */, 3 /* row offset 1 */, 2 /* col offset 2 */, 1 /* row offset 2 */);
 ```
-1.8" Wide angle LCD 128x160
+### 1.8" Wide angle LCD 128x160
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */,
    128 /* width */, 160 /* height */, 0 /* col offset 1 */, 0 /* row offset 1 */, 0 /* col offset 2 */, 0 /* row offset 2 */, false /* BGR */);
 ```
-1.5" GREENTAB B 128x128
+### 1.5" GREENTAB B 128x128
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */,
     128 /* width */, 128 /* height */, 2 /* col offset 1 */, 3 /* row offset 1 */, 2 /* col offset 2 */, 1 /* row offset 2 */);
 ```
-1.5" GREENTAB C 128x128
+### 1.5" GREENTAB C 128x128
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */,
     128 /* width */, 128 /* height */, 0 /* col offset 1 */, 32 /* row offset 1 */);
 ```
-0.96" IPS LCD 80x160
+### 0.96" IPS LCD 80x160
 ```
 Arduino_GFX *gfx = new Arduino_ST7735(bus, 7 /* RST */, 3 /* rotation */, true /* IPS */,
     80 /* width */, 160 /* height */, 26 /* col offset 1 */, 1 /* row offset 1 */, 26 /* col offset 2 */, 1 /* row offset 2 */);
 ```
 
-### ST7789 LCD
-2.4" LCD 240x320
+## ST7789 LCD
+### 2.4" LCD 240x320
 ```
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 7 /* RST */, 0 /* rotation */);
 ```
-2.4" IPS LCD 240x320
+### 2.4" IPS LCD 240x320
 ```
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
-1.69" IPS round corner LCD 240x280
+### 1.69" IPS round corner LCD 240x280
 ```
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */,
     240 /* width */, 280 /* height */, 0 /* col offset 1 */, 20 /* row offset 1 */, 0 /* col offset 2 */, 20 /* row offset 2 */);
 ```
-1.3"/1.5" square IPS LCD 240x240
+### 1.3"/1.5" square IPS LCD 240x240
 ```
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 7 /* RST */, 2 /* rotation */, true /* IPS */,
     240 /* width */, 240 /* height */, 0 /* col offset 1 */, 80 /* row offset 1 */);
 ```
-1.14" IPS LCD 135x240 TTGO T-Display
+### 1.14" IPS LCD 135x240 TTGO T-Display
 ```
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */,
     135 /* width */, 240 /* height */, 53 /* col offset 1 */, 40 /* row offset 1 */, 52 /* col offset 2 */, 40 /* row offset 2 */);
 ```
 
-### ST7796 LCD
-4" LCD 320x480
+## ST7796 LCD
+### 4" LCD 320x480
 ```
 Arduino_GFX *gfx = new Arduino_ST7796(bus, 7 /* RST */, 0 /* rotation */);
 ```
-4" IPS LCD 320x480
+### 4" IPS LCD 320x480
 ```
 Arduino_GFX *gfx = new Arduino_ST7796(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
