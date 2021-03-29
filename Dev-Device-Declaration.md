@@ -1,4 +1,4 @@
-### ESP32_LCDKIT
+### ESP32 LCDKIT
 ```
 #include <Arduino_GFX_Library.h>
 #define TFT_BL 23
@@ -6,11 +6,14 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(19 /* DC */, 5 /* CS */, 22 /* SCK *
 Arduino_GFX *gfx = new Arduino_ILI9341(bus, 18 /* RST */, 1 /* rotation */);
 ```
 
-### MAKERFABS_TFT_TOUCH_3_5
+### MAKERFABS ESP32 3.5" TFT TOUCH With Camera
+```
+#include <Arduino_GFX_Library.h>
 Arduino_DataBus *bus = new Arduino_ESP32SPI(33 /* DC */, 15 /* CS */, 14 /* SCK */, 13 /* MOSI */, 12 /* MISO */);
 Arduino_GFX *gfx = new Arduino_ILI9488_18bit(bus, -1 /* RST */, 1 /* rotation */);
+```
 
-### TTGO_T_DISPLAY
+### TTGO T-DISPLAY
 ```
 #include <Arduino_GFX_Library.h>
 #define TFT_BL 4
@@ -18,7 +21,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(16 /* DC */, 5 /* CS */, 18 /* SCK *
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 23 /* RST */, 2 /* rotation */, true /* IPS */, 135 /* width */, 240 /* height */, 53 /* col offset 1 */, 40 /* row offset 1 */, 52 /* col offset 2 */, 40 /* row offset 2 */);
 ```
 
-### WT32_SC01
+### WT32-SC01
 ```
 #include <Arduino_GFX_Library.h>
 #define TFT_BL 23
