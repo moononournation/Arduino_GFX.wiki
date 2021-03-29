@@ -21,7 +21,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(16 /* DC */, 5 /* CS */, 18 /* SCK *
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 23 /* RST */, 2 /* rotation */, true /* IPS */, 135 /* width */, 240 /* height */, 53 /* col offset 1 */, 40 /* row offset 1 */, 52 /* col offset 2 */, 40 /* row offset 2 */);
 ```
 
-### WT-32-SC01
+### wireless-tag WT-32-SC01
 ```
 #include <Arduino_GFX_Library.h>
 #define TFT_BL 23
