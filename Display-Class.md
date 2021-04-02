@@ -38,19 +38,19 @@ Arduino_GFX *gfx = new Arduino_ILI9341(bus, 7 /* RST */, 0 /* rotation */);
 ## ILI9481 LCD 320x480
 This display not support 16-bit SPI. It require convert from 16-bit to 18-bit for every pixels so it is not very efficient.
 ```
-Arduino_GFX *gfx = new Arduino_ILI9481_18bit(bus, 7 /* RST */, 0 /* rotation */);
+Arduino_GFX *gfx = new Arduino_ILI9481_18bit(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */);
 ```
 
 ## ILI9486 LCD 320x480
 This display not support 16-bit SPI. It require convert from 16-bit to 18-bit for every pixels so it is not very efficient.
 ```
-Arduino_GFX *gfx = new Arduino_ILI9486_18bit(bus, 7 /* RST */, 0 /* rotation */);
+Arduino_GFX *gfx = new Arduino_ILI9486_18bit(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */);
 ```
 
 ## ILI9488 LCD 320x480
 This display not support 16-bit SPI. It require convert from 16-bit to 18-bit for every pixels so it is not very efficient.
 ```
-Arduino_GFX *gfx = new Arduino_ILI9488_18bit(bus, 7 /* RST */, 0 /* rotation */);
+Arduino_GFX *gfx = new Arduino_ILI9488_18bit(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */);
 ```
 
 ## JBT6K71 LCD 240x320
