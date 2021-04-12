@@ -3,26 +3,26 @@
 ## Hardware SPI
 Underlaying of this data bus class is Arduino generic SPIClass, so it works for most Arduino board that support hardware SPI.
 ```
-Arduino_DataBus *bus = new Arduino_HWSPI(9 /* DC */, 10 /* CS */);
+Arduino_DataBus *bus = new Arduino_HWSPI(8 /* DC */, 9 /* CS */);
 ```
 
 ## Software SPI
 * MISO pin is optional (Arduino_GFX not yet have any features read from display)
 ```
-Arduino_DataBus *bus = new Arduino_SWSPI(9 /* DC */, 10 /* CS */, 13 /* SCK */, 11 /* MOSI */, -1 /* MISO */);
+Arduino_DataBus *bus = new Arduino_SWSPI(8 /* DC */, 9 /* CS */, 13 /* SCK */, 11 /* MOSI */, -1 /* MISO */);
 ```
 
 ## Arduino Nano 33 BLE / BLE Sense
 There are various SPI class in ArduinoCore-mbed, Arduino_GFX implemented 2 of them.
 ### Mbed SPI
 ```
-Arduino_DataBus *bus = new Arduino_mbedSPI(9 /* DC */, 10 /* CS */);
+Arduino_DataBus *bus = new Arduino_mbedSPI(8 /* DC */, 9 /* CS */);
 ```
 ### Nrfx SPI
 Lower level API and faster
 * MISO pin is optional (Arduino_GFX not yet have any features read from display)
 ```
-Arduino_DataBus *bus = new Arduino_NRFXSPI(9 /* DC */, 10 /* CS */, 13 /* SCK */, 11 /* MOSI */, 12 /* MISO */);
+Arduino_DataBus *bus = new Arduino_NRFXSPI(8 /* DC */, 9 /* CS */, 13 /* SCK */, 11 /* MOSI */, 12 /* MISO */);
 ```
 
 ## ESP32
