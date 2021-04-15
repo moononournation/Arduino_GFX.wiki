@@ -59,6 +59,12 @@ Arduino_GFX *gfx = new Arduino_JBT6K71(bus, 7 /* RST */, 0 /* rotation */, true 
     240 /* width */, 320 /* height */, 0 /* col offset 1 */, 0 /* row offset 1 */, 16 /* col offset 2 */, 0 /* row offset 2 */);
 ```
 
+## NT39125 LCD 240x376
+```
+Arduino_GFX *gfx = new Arduino_NT39125(bus, TFT_RST, 2 /* rotation */, false /* IPS */,
+    240 /* width */, 376 /* height */, 0 /* col offset 1 */, 0 /* row offset 1 */, 0 /* col offset 2 */, 56 /* row offset 2 */);
+```
+
 ## R61529 IPS LCD 320x480
 ```
 Arduino_GFX *gfx = new Arduino_R61529(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
