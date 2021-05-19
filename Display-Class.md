@@ -20,6 +20,12 @@ Arduino_GFX *gfx = new Arduino_HX8347D(bus, 7 /* RST */, 0 /* rotation */, true 
 Arduino_GFX *gfx = new Arduino_HX8352C(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
+## HX8357A IPS LCD 320x480
+currently only portrait works, i.e. rotation 0 and 2.
+```
+Arduino_GFX *gfx = new Arduino_HX8357A(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
+```
+
 ## HX8357B IPS LCD 320x480
 ```
 Arduino_GFX *gfx = new Arduino_HX8357B(bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
@@ -32,7 +38,12 @@ Arduino_GFX *gfx = new Arduino_ILI9225(bus, 7 /* RST */);
 
 ## ILI9341 LCD 240x320
 ```
-Arduino_GFX *gfx = new Arduino_ILI9341(bus, 7 /* RST */, 0 /* rotation */);
+Arduino_GFX *gfx = new Arduino_ILI9341(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */);
+```
+
+## ILI9342 LCD 320x240
+```
+Arduino_GFX *gfx = new Arduino_ILI9342(bus, 7 /* RST */, 0 /* rotation */, false /* IPS */);
 ```
 
 ## ILI9481 LCD 320x480
@@ -59,9 +70,14 @@ Arduino_GFX *gfx = new Arduino_JBT6K71(bus, 7 /* RST */, 0 /* rotation */, true 
     240 /* width */, 320 /* height */, 0 /* col offset 1 */, 0 /* row offset 1 */, 16 /* col offset 2 */, 0 /* row offset 2 */);
 ```
 
+## NT35510 LCD 480x800
+```
+Arduino_GFX *gfx = new Arduino_NT35510(bus, 7 /* RST */, 0 /* rotation */);
+```
+
 ## NT39125 LCD 240x376
 ```
-Arduino_GFX *gfx = new Arduino_NT39125(bus, TFT_RST, 2 /* rotation */, false /* IPS */,
+Arduino_GFX *gfx = new Arduino_NT39125(bus, 7 /* RST */, 2 /* rotation */, false /* IPS */,
     240 /* width */, 376 /* height */, 0 /* col offset 1 */, 0 /* row offset 1 */, 0 /* col offset 2 */, 56 /* row offset 2 */);
 ```
 
