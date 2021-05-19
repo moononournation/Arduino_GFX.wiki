@@ -53,3 +53,14 @@ Arduino_DataBus *bus = new Arduino_ESP32PAR16(32 /* DC */, -1 /* CS */, 21 /* WR
 ```
 Arduino_DataBus *bus = new Arduino_ESP8266SPI(5 /* DC */, 15 /* CS */);
 ```
+
+## Raspberry Pi Pico
+### SPI
+```
+Arduino_DataBus *bus = new Arduino_RPiPicoSPI(27 /* DC */, 17 /* CS */, PIN_SPI0_SCK /* SCK */, PIN_SPI0_MOSI /* MOSI */, PIN_SPI0_MISO /* MISO */, spi0 /* spi */);
+```
+### Parallel 8-bit
+Display D0-D7 connect to GPIO 0-7.
+```
+Arduino_DataBus *bus = new Arduino_RPiPicoPAR8(27 /* DC */, 17 /* CS */, 18 /* WR */, 19 /* RD */);
+```
