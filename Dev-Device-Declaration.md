@@ -53,6 +53,15 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(21 /* DC */, 5 /* CS */, SCK, MOSI, 
 Arduino_GFX *gfx = new Arduino_ILI9341(bus, -1 /* RST */, 3 /* rotation */);
 ```
 
+### Open-SmartWatch
+provided by [cosismo](https://github.com/cosismo)
+```
+#include <Arduino_GFX_Library.h>
+#define TFT_BL 9
+Arduino_DataBus *bus = new Arduino_ESP32SPI(12 /* DC */, 5 /* CS */, 18 /* SCK */, 23 /* MOSI */, -1 /* MISO */);
+Arduino_GFX *gfx = new Arduino_GC9A01(bus, 33 /* RST */, 3 /* rotation */, true /* IPS */);
+```
+
 ### TTGO T-Watch
 ```
 #include <Arduino_GFX_Library.h>
