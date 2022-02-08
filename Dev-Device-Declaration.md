@@ -6,6 +6,14 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(19 /* DC */, 5 /* CS */, 22 /* SCK *
 Arduino_GFX *gfx = new Arduino_ILI9341(bus, 18 /* RST */, 1 /* rotation */);
 ```
 
+### [ESPboy](https://www.espboy.com)
+```
+#include <Arduino_GFX_Library.h>
+Arduino_DataBus *bus = new Arduino_HWSPI(16 /* DC */, -1 /* CS */);
+Arduino_GFX *gfx = new Arduino_ST7735(bus, -1 /* RST */, 0 /* rotation */, false /* IPS */,
+    128 /* width */, 128 /* height */, 2 /* col offset 1 */, 3 /* row offset 1 */, 2 /* col offset 2 */, 1 /* row offset 2 */);
+```
+
 ### [Makerfabs ESP32 3.5" TFT Touch with Camera](https://www.makerfabs.com/esp32-3.5-inch-tft-touch-capacitive-with-camera.html)
 ```
 #include <Arduino_GFX_Library.h>
