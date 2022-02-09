@@ -9,7 +9,7 @@ Arduino_GFX *gfx = new Arduino_ILI9341(bus, 18 /* RST */, 1 /* rotation */);
 ### [ESPboy](https://www.espboy.com)
 ```
 #include <Arduino_GFX_Library.h>
-Arduino_DataBus *bus = new Arduino_HWSPI(16 /* DC */, -1 /* CS */);
+Arduino_DataBus *bus = new Arduino_ESP8266SPI(16 /* DC */, -1 /* CS */);
 Arduino_GFX *gfx = new Arduino_ST7735(bus, -1 /* RST */, 0 /* rotation */, false /* IPS */,
     128 /* width */, 128 /* height */, 2 /* col offset 1 */, 3 /* row offset 1 */, 2 /* col offset 2 */, 1 /* row offset 2 */);
 ```
