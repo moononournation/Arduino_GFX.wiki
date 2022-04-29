@@ -94,7 +94,7 @@ Arduino_GFX *gfx = new Arduino_ILI9488_18bit(
   bus, 7 /* RST */, 0 /* rotation */, false /* IPS */);
 ```
 
-// ILI9806 LCD 480x854
+## ILI9806 LCD 480x854
 ```C
 Arduino_DataBus *bus = new Arduino_ESP32S2PAR16Q(
   35 /* DC */, 34 /* CS */, 16 /* WR */, 36 /* RD */);
