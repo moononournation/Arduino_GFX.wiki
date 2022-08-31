@@ -159,7 +159,10 @@ Arduino_GFX *gfx = new Arduino_SSD1351(
 ```
 
 ## ST7701 IPS LCD 480x480
-Currently only supported by ESP32S3
+Currently only supported by ESP32S3. The init code have 3 variations, please try another variation if it doesn't work:
+* st7701_type1_init_operations
+* st7701_type2_init_operations
+* st7701_type3_init_operations
 ```C
 Arduino_ESP32RGBPanel *bus = new Arduino_ESP32RGBPanel(
   39 /* CS */, 48 /* SCK */, 47 /* SDA */,
@@ -169,7 +172,10 @@ Arduino_ESP32RGBPanel *bus = new Arduino_ESP32RGBPanel(
   15 /* B0 */, 14 /* B1 */, 13 /* B2 */, 12 /* B3 */, 11 /* B4 */
 );
 Arduino_ST7701_RGBPanel *gfx = new Arduino_ST7701_RGBPanel(
-  bus, GFX_NOT_DEFINED, 480 /* width */, 480 /* height */);
+  bus, GFX_NOT_DEFINED /* RST */, 0 /* rotation */,
+  true /* IPS */, 480 /* width */, 480 /* height */,
+  st7701_type1_init_operations, sizeof(st7701_type1_init_operations),
+  true /* BGR */);
 ```
 
 ## ST7735 LCD
