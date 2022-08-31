@@ -1,5 +1,18 @@
 * RST pin is optional (The display RST pin can simply connect to the dev board reset pin, input -1 in this case)
 
+## GC9503V IPS LCD 480x480
+Currently only supported by ESP32S3.
+```C
+Arduino_ESP32RGBPanel *bus = new Arduino_ESP32RGBPanel(
+    0 /* CS */, 10 /* SCK */, 9 /* SDA */,
+    13 /* DE */, 12 /* VSYNC */, 11 /* HSYNC */, 14 /* PCLK */,
+    2 /* R0 */, 17 /* R1 */, 16 /* R2 */, 1 /* R3 */, 15 /* R4 */,
+    41 /* G0 */, 46 /* G1 */, 3 /* G2 */, 42 /* G3 */, 8 /* G4 */, 18 /* G5 */,
+    10 /* B0 */, 9 /* B1 */, 40 /* B2 */, 20 /* B3 */, 19 /* B4 */
+);
+Arduino_GC9503V_RGBPanel *gfx = new Arduino_GC9503V_RGBPanel(bus, GFX_NOT_DEFINED /* RST */, 480, 480);
+```
+
 ## GC9A01 IPS LCD 240x240
 ```C
 Arduino_GFX *gfx = new Arduino_GC9A01(
