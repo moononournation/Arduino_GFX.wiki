@@ -149,7 +149,7 @@ Arduino_GFX *gfx = new Arduino_R61529(
 
 ## Raspberry Pi DPI Display
 Raspberry Pi have various DPI(or RGB) display, and each display provided DPI timing parameters.
-E.g. Waveshare 7" RPi DPI LCD: https://www.waveshare.com/wiki/7inch_LCD_for_Pi
+For example, [[Waveshare 7" RPi DPI LCD](https://www.waveshare.com/wiki/7inch_LCD_for_Pi)]
 dpi_timings=1024 1 40 48 128 600 1 13 3 45 0 0 0 60 0 37000000 6
 ```C
 Arduino_ESP32RGBPanel *bus = new Arduino_ESP32RGBPanel(
