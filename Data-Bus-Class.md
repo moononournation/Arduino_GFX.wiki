@@ -138,7 +138,7 @@ Display D0-D7 connect to GPIO 0-7.
 ```C
 Arduino_DataBus *bus = new Arduino_RPiPicoPAR8(27 /* DC */, 17 /* CS */, 18 /* WR */, 19 /* RD */);
 ```
-### 16-bit
+#### 16-bit
 Display D0-D15 connect to GPIO 0-15.
 ```C
 Arduino_DataBus *bus = new Arduino_RPiPicoPAR16(27 /* DC */, 17 /* CS */, 18 /* WR */, 19 /* RD */);
