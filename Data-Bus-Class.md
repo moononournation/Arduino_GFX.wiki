@@ -88,7 +88,7 @@ Arduino_DataBus *bus = new Arduino_ESP32PAR16(32 /* DC */, GFX_NOT_DEFINED /* CS
     27 /* D8 */, 14 /* D9 */, 12 /* D10 */, 13 /* D11 */, 15 /* D12 */, 2 /* D13 */, 0 /* D14 */, 4 /* D15 */);
 ```
 
-## ESP32-S2 addition class
+## ESP32-S2 addition classes
 ### Parallel
 * RD pin is optional (Arduino_GFX not yet have any features read from display), but you still need pull-up RD pin if not connect to a GPIO
 * Arduino_ESP32S2PAR8Q, and Arduino_ESP32S2PAR16Q are faster variation class but may not work for all displays.
@@ -103,7 +103,7 @@ Display D0-D15 connect to GPIO 0-15
 Arduino_DataBus *bus = new Arduino_ESP32S2PAR16(TFT_DC, TFT_CS, 16 /* WR */, 17 /* RD */);
 ```
 
-## ESP32-S3 addition class
+## ESP32-S3 addition classes
 ### Parallel
 ESP32-S3 parallel classes utilize ESP32-S3 i80 LCD interface
 #### 8-bit
@@ -131,12 +131,13 @@ Arduino_DataBus *bus = new Arduino_ESP8266SPI(5 /* DC */, 15 /* CS */);
 ```
 Arduino_DataBus *bus = new Arduino_RPiPicoSPI(27 /* DC */, 17 /* CS */, 18 /* SCK */, 19 /* MOSI */, 16 /* MISO */, spi0 /* spi */);
 ```
-### Parallel 8-bit
+### Parallel
+#### 8-bit
 Display D0-D7 connect to GPIO 0-7.
 ```
 Arduino_DataBus *bus = new Arduino_RPiPicoPAR8(27 /* DC */, 17 /* CS */, 18 /* WR */, 19 /* RD */);
 ```
-### Parallel 16-bit
+### 16-bit
 Display D0-D15 connect to GPIO 0-15.
 ```
 Arduino_DataBus *bus = new Arduino_RPiPicoPAR16(27 /* DC */, 17 /* CS */, 18 /* WR */, 19 /* RD */);
