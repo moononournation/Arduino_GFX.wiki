@@ -62,6 +62,7 @@ Arduino_DataBus *bus = new Arduino_NRFXSPI(8 /* DC */, 9 /* CS */, 13 /* SCK */,
 ```
 
 ## ESP32
+Below classes can use with ESP32 family such as ESP32, ESP32-S2, ESP32-S3 and ESP32-C3.
 ### SPI
 Support hardware 8-bit and 9-bit SPI
 * DC pin is optional (GFX_NOT_DEFINED means using 9-bit SPI)
