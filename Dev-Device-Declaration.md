@@ -1,3 +1,10 @@
+### [ESP32_1732S019]
+```C
+#define GFX_BL 14
+Arduino_DataBus *bus = new Arduino_ESP32SPI(11 /* DC */, 10 /* CS */, 12 /* SCK */, 13 /* MOSI */, GFX_NOT_DEFINED /* MISO */);
+Arduino_GFX *gfx = new Arduino_ST7789(bus, 1 /* RST */, 0 /* rotation */, true /* IPS */, 170 /* width */, 320 /* height */, 35 /* col offset 1 */, 0 /* row offset 1 */, 35 /* col offset 2 */, 0 /* row offset 2 */);
+```
+
 ### [ESP32_2432S028]
 ```C
 #include <Arduino_GFX_Library.h>
