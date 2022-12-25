@@ -1,6 +1,6 @@
 * CS pin is optional (Some display breakout board does not have CS pin, input GFX_NOT_DEFINED in this case)
 
-#SPI
+# SPI
 
 ## Hardware SPI
 Underlaying of this data bus class is Arduino generic SPIClass, so it works for most Arduino board that support hardware SPI.
