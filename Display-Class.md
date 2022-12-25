@@ -1,22 +1,19 @@
 * RST pin is optional (The display RST pin can simply connect to the dev board reset pin, input -1 in this case)
 
-## GC9503V IPS LCD 480x480
-Currently only supported by ESP32S3.
-```C
-Arduino_ESP32RGBPanel *bus = new Arduino_ESP32RGBPanel(
-    0 /* CS */, 10 /* SCK */, 9 /* SDA */,
-    13 /* DE */, 12 /* VSYNC */, 11 /* HSYNC */, 14 /* PCLK */,
-    2 /* R0 */, 17 /* R1 */, 16 /* R2 */, 1 /* R3 */, 15 /* R4 */,
-    41 /* G0 */, 46 /* G1 */, 3 /* G2 */, 42 /* G3 */, 8 /* G4 */, 18 /* G5 */,
-    10 /* B0 */, 9 /* B1 */, 40 /* B2 */, 20 /* B3 */, 19 /* B4 */
-);
-Arduino_GC9503V_RGBPanel *gfx = new Arduino_GC9503V_RGBPanel(bus, GFX_NOT_DEFINED /* RST */, 480, 480);
-```
-
 ## GC9A01 IPS LCD 240x240
 ```C
 Arduino_GFX *gfx = new Arduino_GC9A01(
   bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
+```
+
+## GC9106 IPS LCD 80x160
+```C
+Arduino_GFX *gfx = new Arduino_GC9106(bus, TFT_RST, 0 /* rotation */, true /* IPS */);
+```
+
+## GC9107 IPS LCD 128x128
+```C
+Arduino_GFX *gfx = new Arduino_GC9107(bus, TFT_RST, 0 /* rotation */, true /* IPS */);
 ```
 
 ## HX8347C IPS LCD 240x320
@@ -48,6 +45,11 @@ Arduino_GFX *gfx = new Arduino_HX8357A(
 ```C
 Arduino_GFX *gfx = new Arduino_HX8357B(
   bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
+```
+
+## HX8369A LCD 480x800
+```C
+Arduino_GFX *gfx = new Arduino_HX8369A(bus, TFT_RST, 0 /* rotation */, false /* IPS */, 480, 800, 0, 7, 0, 57);
 ```
 
 ## ILI9225 LCD 176x220
@@ -124,6 +126,11 @@ Arduino_GFX *gfx = new Arduino_JBT6K71(
   16 /* col offset 2 */, 0 /* row offset 2 */);
 ```
 
+## NT35310 LCD 320x480
+```C
+Arduino_GFX *gfx = new Arduino_NT35310(bus, TFT_RST, 0 /* rotation */);
+```
+
 ## NT35510 LCD 480x800
 ```C
 Arduino_DataBus *bus = new Arduino_ESP32S2PAR16Q(
@@ -141,28 +148,15 @@ Arduino_GFX *gfx = new Arduino_NT39125(
   0 /* col offset 2 */, 56 /* row offset 2 */);
 ```
 
+## NV3041A IPS LCD
+```C
+Arduino_GFX *gfx = new Arduino_NV3041A(bus, TFT_RST, 0 /* rotation */, true /* IPS */);
+```
+
 ## R61529 IPS LCD 320x480
 ```C
 Arduino_GFX *gfx = new Arduino_R61529(
   bus, 7 /* RST */, 0 /* rotation */, true /* IPS */);
-```
-
-## Raspberry Pi DPI Display
-Raspberry Pi have various DPI(or RGB) display, and each display provided DPI timing parameters.
-For example, [[Waveshare 7" RPi DPI LCD](https://www.waveshare.com/wiki/7inch_LCD_for_Pi)]
-dpi_timings=1024 1 40 48 128 600 1 13 3 45 0 0 0 60 0 37000000 6
-```C
-Arduino_ESP32RGBPanel *bus = new Arduino_ESP32RGBPanel(
-    GFX_NOT_DEFINED /* CS */, GFX_NOT_DEFINED /* SCK */, GFX_NOT_DEFINED /* SDA */,
-    18 /* DE */, 17 /* VSYNC */, 16 /* HSYNC */, 21 /* PCLK */,
-    4 /* R0 */, 3 /* R1 */, 2 /* R2 */, 1 /* R3 */, 0 /* R4 */,
-    10 /* G0 */, 9 /* G1 */, 8 /* G2 */, 7 /* G3 */, 6 /* G4 */, 5 /* G5 */,
-    15 /* B0 */, 14 /* B1 */, 13 /* B2 */, 12 /* B3 */, 11 /* B4 */
-);
-Arduino_RPi_DPI_RGBPanel *gfx = new Arduino_RPi_DPI_RGBPanel(
-  bus,
-  1024 /* width */, 1 /* hsync_polarity */, 40 /* hsync_front_porch */, 48 /* hsync_pulse_width */, 128 /* hsync_back_porch */,
-  600 /* height */, 1 /* vsync_polarity */, 13 /* vsync_front_porch */, 3 /* vsync_pulse_width */, 45 /* vsync_back_porch */);
 ```
 
 ## SEPS525 OLED 160x128
@@ -187,26 +181,6 @@ Arduino_GFX *gfx = new Arduino_SSD1331(
 ```C
 Arduino_GFX *gfx = new Arduino_SSD1351(
   bus, 7 /* RST */, 0 /* rotation */);
-```
-
-## ST7701 IPS LCD 480x480
-Currently only supported by ESP32S3. The init code have 3 variations, please try another variation if it doesn't work:
-* st7701_type1_init_operations
-* st7701_type2_init_operations
-* st7701_type3_init_operations
-```C
-Arduino_ESP32RGBPanel *bus = new Arduino_ESP32RGBPanel(
-  39 /* CS */, 48 /* SCK */, 47 /* SDA */,
-  18 /* DE */, 17 /* VSYNC */, 16 /* HSYNC */, 21 /* PCLK */,
-  4 /* R0 */, 3 /* R1 */, 2 /* R2 */, 1 /* R3 */, 0 /* R4 */,
-  10 /* G0 */, 9 /* G1 */, 8 /* G2 */, 7 /* G3 */, 6 /* G4 */, 5 /* G5 */,
-  15 /* B0 */, 14 /* B1 */, 13 /* B2 */, 12 /* B3 */, 11 /* B4 */
-);
-Arduino_ST7701_RGBPanel *gfx = new Arduino_ST7701_RGBPanel(
-  bus, GFX_NOT_DEFINED /* RST */, 0 /* rotation */,
-  true /* IPS */, 480 /* width */, 480 /* height */,
-  st7701_type1_init_operations, sizeof(st7701_type1_init_operations),
-  true /* BGR */);
 ```
 
 ## ST7735 LCD
@@ -301,7 +275,7 @@ Arduino_GFX *gfx = new Arduino_ST7789(
   240 /* width */, 240 /* height */,
   0 /* col offset 1 */, 80 /* row offset 1 */);
 ```
-### 1.14" IPS LCD 135x240 TTGO T-Display
+### 1.14" IPS LCD 135x240
 ```C
 Arduino_GFX *gfx = new Arduino_ST7789(
   bus, 7 /* RST */, 0 /* rotation */, true /* IPS */,
