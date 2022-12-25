@@ -124,7 +124,7 @@ Arduino_GFX *gfx = new Arduino_ST7735(bus, -1 /* RST */, 0 /* rotation */, false
     128 /* width */, 128 /* height */, 2 /* col offset 1 */, 3 /* row offset 1 */, 2 /* col offset 2 */, 1 /* row offset 2 */);
 ```
 
-### [ESP32_S3_EYE]
+### [ESP32-S3-EYE](https://github.com/espressif/esp-who/blob/master/docs/en/get-started/ESP32-S3-EYE_Getting_Started_Guide.md)
 ```C
 #include <Arduino_GFX_Library.h>
 #define GFX_BL 48
@@ -132,7 +132,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(43 /* DC */, 44 /* CS */, 21 /* SCK 
 Arduino_GFX *gfx = new Arduino_ST7789(bus, GFX_NOT_DEFINED /* RST */, 0 /* rotation */, true /* IPS */, 240 /* width */, 240 /* height */, 0 /* col offset 1 */, 0 /* row offset 1 */, 0 /* col offset 2 */, 80 /* row offset 2 */);
 ```
 
-### [ESP32_S3_RGB]
+### [ESP32-S3-RGB](https://www.aliexpress.com/i/1005004013252670.html)
 ```C
 #include <Arduino_GFX_Library.h>
 #define GFX_BL 38
@@ -231,7 +231,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(6 /* DC */, 5 /* CS */, 3 /* SCK */,
 Arduino_GFX *gfx = new Arduino_GC9107(bus, 1 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### [WT32_SC01]
+### [WT32-SC01](http://www.wireless-tag.com/portfolio/wt32-sc01/)
 ```C
 #include <Arduino_GFX_Library.h>
 #define GFX_BL 23
@@ -247,7 +247,7 @@ Arduino_DataBus *bus = new Arduino_HWSPI(LCD_DC /* DC */, LCD_SS_PIN /* CS */);
 Arduino_GFX *gfx = new Arduino_ILI9341(bus, -1 /* RST */, 3 /* rotation */);
 ```
 
-### [ARDUINO_ESP32_S3_BOX]
+### [ESP32-S3-BOX](https://www.espressif.com/en/news/ESP32-S3-BOX_video)
 ```C
 #include <Arduino_GFX_Library.h>
 #define GFX_BL 45
@@ -280,7 +280,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(12 /* DC */, 5 /* CS */, 18 /* SCK *
 Arduino_GFX *gfx = new Arduino_GC9A01(bus, 33 /* RST */, 3 /* rotation */, true /* IPS */);
 ```
 
-### [TTGO T-Watch](http://www.lilygo.cn/prod_view.aspx?Id=1380)
+### [LILYGO T-Watch](http://www.lilygo.cn/prod_view.aspx?Id=1380)
 ```C
 #include <Arduino_GFX_Library.h>
 #define TFT_BL 12
@@ -295,7 +295,7 @@ Arduino_GFX *gfx = new Arduino_ST7789(bus, -1 /* RST */, 2 /* rotation */, true 
 Arduino_DataBus *bus = new Arduino_RPiPicoSPI(8 /* DC */, 9 /* CS */, 10 /* SCK */, 11 /* MOSI */, UINT8_MAX /* MISO */, spi1 /* spi */);
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 12 /* RST */, 3 /* rotation */, true /* IPS */, 240, 240, 0, 80);
 ```
-### [ZX3D50CE02S]
+### [ZX3D50CE02S](https://github.com/wireless-tag-com/ZX3D50CE02S)
 ```C
 #include <Arduino_GFX_Library.h>
 #define GFX_BL 45
