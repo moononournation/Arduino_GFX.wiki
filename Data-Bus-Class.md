@@ -1,5 +1,7 @@
 * CS pin is optional (Some display breakout board does not have CS pin, input GFX_NOT_DEFINED in this case)
 
+#SPI
+
 ## Hardware SPI
 Underlaying of this data bus class is Arduino generic SPIClass, so it works for most Arduino board that support hardware SPI.
 ```
@@ -11,6 +13,8 @@ Arduino_DataBus *bus = new Arduino_HWSPI(8 /* DC */, 9 /* CS */);
 ```
 Arduino_DataBus *bus = new Arduino_SWSPI(8 /* DC */, 9 /* CS */, 13 /* SCK */, 11 /* MOSI */, GFX_NOT_DEFINED /* MISO */);
 ```
+
+# Parallel Interface
 
 ## Software Parallel
 This is very slow but it works.
@@ -26,6 +30,18 @@ This class direct use AVR 8-bit port as parallel interface. Most dev board not b
 * RD pin is optional (Arduino_GFX not yet have any features read from display), but you still need pull-up RD pin if not connect to a GPIO
 ```
 Arduino_DataBus *bus = new Arduino_AVRPAR8(4 /* DC */, 5 /* CS */, 18 /* WR */, 19 /* RD */, 2 /* PORT */);
+```
+
+# RGB Interface
+Currently only ESP32-S3 support RGB Interface.
+```
+Arduino_ESP32RGBPanel *rgbpanel = new Arduino_ESP32RGBPanel(
+    18 /* DE */, 17 /* VSYNC */, 16 /* HSYNC */, 21 /* PCLK */,
+    4 /* R0 */, 3 /* R1 */, 2 /* R2 */, 1 /* R3 */, 0 /* R4 */,
+    10 /* G0 */, 9 /* G1 */, 8 /* G2 */, 7 /* G3 */, 6 /* G4 */, 5 /* G5 */,
+    15 /* B0 */, 14 /* B1 */, 13 /* B2 */, 12 /* B3 */, 11 /* B4 */,
+    1 /* hsync_polarity */, 40 /* hsync_front_porch */, 48 /* hsync_pulse_width */, 128 /* hsync_back_porch */,
+    1 /* vsync_polarity */, 13 /* vsync_front_porch */, 3 /* vsync_pulse_width */, 45 /* vsync_back_porch */);
 ```
 
 ## Arduino Nano 33 BLE / BLE Sense
