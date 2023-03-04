@@ -1,3 +1,5 @@
+## Non-predefined board in Arduino IDE
+
 ### [ESP32-1732S019](https://www.aliexpress.com/item/1005005059421229.html)
 ```C
 #include <Arduino_GFX_Library.h>
@@ -239,7 +241,7 @@ Arduino_DataBus *bus = new Arduino_ESP32LCD8(
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 5 /* RST */, 0 /* rotation */, true /* IPS */, 170 /* width */, 320 /* height */, 35 /* col offset 1 */, 0 /* row offset 1 */, 35 /* col offset 2 */, 0 /* row offset 2 */);
 ```
 
-### [LILYGO T-RGB]
+### [LILYGO T-RGB](https://www.lilygo.cc/products/t-rgb)
 ```C
 #include <Wire.h>
 #define GFX_EXTRA_PRE_INIT()                                    \
@@ -261,7 +263,7 @@ Arduino_RGB_Display *gfx = new Arduino_RGB_Display(
     bus, GFX_NOT_DEFINED /* RST */, st7701_type4_init_operations, sizeof(st7701_type4_init_operations));
 ```
 
-### [LILYGO T-QT]
+### [LILYGO T-QT](https://www.lilygo.cc/products/t-qt-v1-1)
 ```C
 #define GFX_EXTRA_PRE_INIT()        \
   {                                 \
@@ -272,7 +274,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(6 /* DC */, 5 /* CS */, 3 /* SCK */,
 Arduino_GFX *gfx = new Arduino_GC9107(bus, 1 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### [LILYGO T-Watch 2021]
+### [LILYGO T-Watch 2021](https://www.lilygo.cc/products/t-watch-2021)
 ```C
 #define GFX_BL 21
 Arduino_DataBus *bus = new Arduino_ESP32SPI(19 /* DC */, 15 /* CS */, 14 /* SCK */, 13 /* MOSI */, GFX_NOT_DEFINED /* MISO */);
@@ -286,7 +288,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(33 /* DC */, 15 /* CS */, 14 /* SCK 
 Arduino_GFX *gfx = new Arduino_ILI9488_18bit(bus, -1 /* RST */, 1 /* rotation */);
 ```
 
-### [Makerfabs ESP32-S3 TFT 4.0"]
+### [Makerfabs ESP32-S3 TFT 4.0"](https://www.makerfabs.com/esp32-s3-parallel-tft-with-touch-4-inch.html)
 ```C
 Arduino_DataBus *bus = new Arduino_SWSPI(
     GFX_NOT_DEFINED /* DC */, 1 /* CS */,
@@ -303,7 +305,7 @@ Arduino_RGB_Display *gfx = new Arduino_RGB_Display(
     bus, GFX_NOT_DEFINED /* RST */, st7701_type1_init_operations, sizeof(st7701_type1_init_operations));
 ```
 
-### [Makerfabs ESP32-S3 TFT 4.3" v1.3]
+### [Makerfabs ESP32-S3 TFT 4.3" v1.3](https://www.makerfabs.com/esp32-s3-parallel-tft-with-touch-4-3-inch.html)
 ```C
 #define GFX_BL 2
 Arduino_ESP32RGBPanel *rgbpanel = new Arduino_ESP32RGBPanel(
@@ -326,7 +328,7 @@ Arduino_DataBus *bus = new Arduino_ESP32SPI(21 /* DC */, 15 /* CS */, 14 /* SCK 
 Arduino_GFX *gfx = new Arduino_ST7796(bus, 22 /* RST */, 3 /* rotation */);
 ```
 
-### [ZX2D10GE10R-V4848]
+### [ZX2D10GE10R-V4848](https://github.com/wireless-tag-com/ZX2D10GE01R-V4848)
 ```C
 #define GFX_BL 38
 Arduino_DataBus *bus = new Arduino_SWSPI(
@@ -344,7 +346,7 @@ Arduino_RGB_Display *gfx = new Arduino_RGB_Display(
     bus, GFX_NOT_DEFINED /* RST */, st7701_type7_init_operations, sizeof(st7701_type7_init_operations));
 ```
 
-### [ZX3D50CE02S]
+### [ZX3D50CE02S](https://github.com/wireless-tag-com/ZX3D50CE02S)
 ```C
 #define GFX_BL 45
 Arduino_DataBus *bus = new Arduino_ESP32LCD8(
@@ -353,7 +355,7 @@ Arduino_DataBus *bus = new Arduino_ESP32LCD8(
 Arduino_GFX *gfx = new Arduino_ST7796(bus, 4 /* RST */, 0 /* rotation */, true /* IPS */);
 ```
 
-### [ZX3D95CE01S-AR]
+### [ZX3D95CE01S-AR](https://github.com/wireless-tag-com/ZX3D95CE01S-AR-4848)
 ```C
 #define GFX_BL 45
 Arduino_DataBus *bus = new Arduino_SWSPI(
@@ -371,13 +373,7 @@ Arduino_RGB_Display *gfx = new Arduino_RGB_Display(
     bus, GFX_NOT_DEFINED /* RST */, gc9503v_type1_init_operations, sizeof(gc9503v_type1_init_operations));
 ```
 
-### [Wio Terminal](https://www.seeedstudio.com/Wio-Terminal-p-4509.html)
-```C
-#include <Arduino_GFX_Library.h>
-// #define TFT_BL LCD_BACKLIGHT
-Arduino_DataBus *bus = new Arduino_HWSPI(LCD_DC /* DC */, LCD_SS_PIN /* CS */);
-Arduino_GFX *gfx = new Arduino_ILI9341(bus, -1 /* RST */, 3 /* rotation */);
-```
+## Predefined board in Arduino IDE
 
 ### [ESP32-S3-BOX](https://www.espressif.com/en/news/ESP32-S3-BOX_video)
 ```C
@@ -436,10 +432,18 @@ Arduino_DataBus *bus = new Arduino_RPiPicoSPI(8 /* DC */, 9 /* CS */, 10 /* SCK 
 Arduino_GFX *gfx = new Arduino_ST7789(bus, 12 /* RST */, 3 /* rotation */, true /* IPS */, 240, 240, 0, 80);
 ```
 
-### [Waveshare RP2040 LCD 1.28]
+### [Waveshare RP2040 LCD 1.28](https://www.waveshare.com/wiki/RP2040-LCD-1.28)
 ```C
 #include <Arduino_GFX_Library.h>
 #define GFX_BL 25
 Arduino_DataBus *bus = new Arduino_RPiPicoSPI(8 /* DC */, 9 /* CS */, 10 /* SCK */, 11 /* MOSI */, 12 /* MISO */, spi1 /* spi */);
 Arduino_GFX *gfx = new Arduino_GC9A01(bus, 12 /* RST */, 0 /* rotation */, true /* IPS */);
+```
+
+### [Wio Terminal](https://www.seeedstudio.com/Wio-Terminal-p-4509.html)
+```C
+#include <Arduino_GFX_Library.h>
+// #define TFT_BL LCD_BACKLIGHT
+Arduino_DataBus *bus = new Arduino_HWSPI(LCD_DC /* DC */, LCD_SS_PIN /* CS */);
+Arduino_GFX *gfx = new Arduino_ILI9341(bus, -1 /* RST */, 3 /* rotation */);
 ```
