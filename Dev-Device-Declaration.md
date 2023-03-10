@@ -352,7 +352,7 @@ Arduino_RGB_Display *gfx = new Arduino_RGB_Display(
     bus, GFX_NOT_DEFINED /* RST */, st7701_type7_init_operations, sizeof(st7701_type7_init_operations));
 ```
 
-### [ZX3D50CE02S](https://github.com/wireless-tag-com/ZX3D50CE02S)
+### [ZX3D50CE02S](https://github.com/wireless-tag-com/ZX3D50CE02S) (or called "WT32-SC01 PLUS")
 ```C
 #define GFX_BL 45
 Arduino_DataBus *bus = new Arduino_ESP32LCD8(
